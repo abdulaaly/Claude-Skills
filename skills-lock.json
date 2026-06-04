@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "skills": {
+    "designing-growth-loops": {
+      "source": "refoundai/lenny-skills",
+      "sourceType": "github",
+      "skillPath": "skills/designing-growth-loops/SKILL.md",
+      "computedHash": "996d945bc1b4aa51bd4853faf862e52554bfe869f8bd24ed8465b5606fe355b6"
+    },
+    "designing-workflow-skills": {
+      "source": "trailofbits/skills",
+      "sourceType": "github",
+      "skillPath": "plugins/workflow-skill-design/skills/designing-workflow-skills/SKILL.md",
+      "computedHash": "a01ebe7b37ec30f5c07f8ff8a4d5e053dbaaf943b0a15fefadbbff6c0e229d19"
+    },
+    "lead-routing": {
+      "source": "claude-office-skills/skills",
+      "sourceType": "github",
+      "skillPath": "lead-routing/SKILL.md",
+      "computedHash": "3820c0a58a16ed237e29bfa71187cd15c9487990940110001d5070ac27e0d759"
+    }
+  }
+}
